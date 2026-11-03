@@ -1,6 +1,8 @@
 import numpy as np
 import pandas as pd
 
+import utils.transport
+import utils.session
 df = pd.read_csv('week-01/data/student-mat.csv', sep=";")
 
 print(df.head())
